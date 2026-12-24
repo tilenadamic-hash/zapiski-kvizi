@@ -1,0 +1,404 @@
+# Krmila in prebavljivost
+? Koliko vlage ima mrva največ?
++ 15 %
+- 25 %
+- 45 %
+- 80 %
+! Sveža zelena krma ima 75–85 % vode, senaža 40–50 %.
+? Kako imenujemo mrvo druge košnje?
++ otava
+- seno
+- otavič
+- trakija
+! Vrstni red: seno, otava, otavič, trakija.
+? Kaj je pogoj za dobro silažo?
++ okolje brez kisika
+- stalno prezračevanje
+- visoka temperatura nad 100 °C
+- dodatek apna
+! Mlečnokislinske bakterije znižajo pH.
+? Katera krmila so predvsem energijska?
++ žita
+- sojine tropine
+- ribja moka
+- slama
+! Vsebujejo okoli 60 % škroba.
+? Kaj loči pogače od tropin?
++ Pogače nastanejo samo s stiskanjem in imajo več olja.
+- Pogače nastanejo z ekstrakcijo in nimajo olja.
+- Pogače so iz žit, tropine iz trave.
+- Razlike ni.
+! Pri tropinah stiskanju sledi še ekstrakcija.
+? Kaj moramo narediti s suhimi pesnimi rezanci pred krmljenjem?
++ namočiti jih
+- zamrzniti jih
+- prepražiti jih
+- zmešati jih s sečnino
+! Močno nabreknejo, zato so suhi nevarni, zlasti za konje.
+? V kolikšnem deležu vmešamo premiks v krmno mešanico?
++ do 2 %
+- do 10 %
+- do 25 %
+- do 50 %
+! Je zelo koncentriran dodatek vitaminov in mineralov.
+? Kaj pomeni TMR?
++ popolnoma zmešan obrok
+- teoretična mlečna rast
+- suha snov obroka
+- krma z zdravili
+! »Total mixed ration«: voluminozna krma, koncentrati in dodatki.
+? Žival zaužije 500 g beljakovin, z blatom izloči 150 g. Kolikšna je navidezna prebavljivost v odstotkih?
+= 70 | 0.1 | %
+! (500 − 150) / 500 = 70 %.
+? Od 150 g izločenih beljakovin je 25 g endogenih, zaužitih je bilo 500 g. Kolikšna je prava prebavljivost v odstotkih?
+= 75 | 0.1 | %
+! (500 − (150 − 25)) / 500 = 75 %. Prava je večja od navidezne.
+? Kdo iz sečnine tvori beljakovine?
++ mikroorganizmi v vampu
+- encimi trebušne slinavke
+- jetra psa
+- celice tankega črevesa
+! Potrebna je previdnost zaradi možne zastrupitve.
+
+# Weendska analiza
+? S katerim faktorjem pomnožimo dušik, da dobimo surove beljakovine?
+= 6.25 | 0 |
+! Beljakovine vsebujejo povprečno 16 % N; 100/16 = 6,25.
+? Pri kateri temperaturi določamo suho snov?
++ 103–105 °C
+- 60–65 °C
+- 520–550 °C
+- 180–200 °C
+! Sušimo do konstantne teže. Pri 520–550 °C določamo pepel.
+? S katero metodo določamo surove maščobe?
++ po Soxhletu
+- po Kjeldahlu
+- po Van Soestu
+- po Feulgenu
+! Ekstrahiramo jih z etrom.
+? Kaj se določa samo računsko?
++ brezdušični izvleček
+- surova vlaknina
+- surovi pepel
+- surove beljakovine
+! Zato se v BDI seštejejo vse napake prejšnjih določitev.
+? Tehtič z vzorcem: pred sušenjem 70,732 g, po sušenju 70,401 g. Vzorec tehta 5,200 g. Koliko odstotkov je vlage?
+= 6.37 | 0.02 | %
+! 0,331 / 5,2 = 6,37 %.
+? Zatehta je 3,189 g, pepela je 0,204 g. Koliko odstotkov je surovega pepela?
+= 6.40 | 0.02 | %
+! 0,204 / 3,189 = 6,40 %.
+? SS 93,63 %, SP 6,40 %, SM 1,02 %, SV 33,43 %, SB 8,37 %. Koliko odstotkov je BDI?
+= 44.41 | 0.05 | %
+! 93,63 − 6,40 − 1,02 − 33,43 − 8,37 = 44,41 %.
+? Seno ima 83,7 g SB/kg in 936,35 g SS/kg. Koliko g SB je v kilogramu suhe snovi?
+= 89.4 | 0.2 | g
+! 83,7 · 1000 / 936,35 = 89,4 g/kg SS.
+? Kaj vsebuje frakcija NDV po Van Soestu?
++ hemicelulozo, celulozo in lignin
+- samo lignin
+- celulozo in lignin
+- škrob in sladkorje
+! KDV vsebuje celulozo in lignin, KDL lignin.
+
+# Psi in mačke
+? Katero aminokislino oziroma podobno snov mora mačka nujno dobiti s hrano, pes pa praviloma ne?
++ tavrin
+- glicin
+- alanin
+- serin
+! Pomanjkanje povzroči okvare srca in mrežnice.
+? Katera maščobna kislina je esencialna za mačko, ne pa za psa?
++ arahidonska
+- linolna
+- palmitinska
+- stearinska
+! Mačka je iz linolne kisline ne tvori dovolj.
+? Izračunajte RER za psa s 25 kg (kcal/dan).
+= 783 | 3 | kcal
+! 70 · 25^{0,75} = 783 kcal.
+? RER psa je 711 kcal, doji 7 mladičev (faktor 5,5). Kolikšen je DER?
+= 3911 | 5 | kcal
+! 711 · 5,5 = 3911 kcal (vižla, 22 kg).
+? Mačka tehta 2,5 kg, idealna masa je 4 kg. Katero maso uporabimo za RER pri pridobivanju teže?
++ 4 kg
+- 2,5 kg
+- 3,25 kg
+- 6,5 kg
+! RER računamo za idealno maso: 198 kcal · 1,3 = 257 kcal.
+? Briketi za pse: 23 % beljakovin, 13 % maščob, 46,8 % OH. Koliko kcal je v 100 g?
+= 354.8 | 1 | kcal
+! 3,5 · 23 + 8,5 · 13 + 3,5 · 46,8 = 354,8 kcal.
+? Pes potrebuje 2003 kcal/dan, hrana ima 354,8 kcal/100 g. Koliko gramov hrane potrebuje?
+= 565 | 2 | g
+! 2003 / 354,8 · 100 = 565 g.
+? Konzerva za mačke: B 6,5 %, M 3 %, OH 7 %. Koliko kcal je v 100 g?
+= 64.5 | 0.3 | kcal
+! 6,5 · 3,9 + 3 · 7,7 + 7 · 3,0 − 5 = 64,45 kcal.
+? Kateri je najboljši kazalnik, da žival dobi pravo količino hrane?
++ spremljanje telesne kondicije (BCS)
+- tabela na vreči
+- barva dlake
+- število obrokov na dan
+! Tabele na embalaži pogosto niso natančne.
+
+# Konji
+? Kje pri konju poteka glavna fermentacija vlaknin?
++ v slepem in debelem črevesu
+- v želodcu
+- v vampu
+- v tankem črevesu
+! Konj je kavdalni fermentator.
+? Česa konj nima?
++ žolčnika
+- slepega črevesa
+- trebušne slinavke
+- želodca
+! Žolč teče stalno, zato konj ni prilagojen na velike količine maščobe naenkrat.
+? Kolikšen naj bo najmanjši delež sena v obroku konja?
++ polovica
+- desetina
+- petina
+- četrtina
+! Pri manj aktivnih je koncentratov le okoli 20 %.
+? Konj 700 kg z BCS 4/10 ima idealno maso 770 kg. Koliko kg krme na dan dobi pri 2 % idealne mase?
+= 15.4 | 0.1 | kg
+! 770 · 0,02 = 15,4 kg. Pri 70 : 30 je to 10,8 kg sena in 4,6 kg koncentratov.
+? Zakaj je kolostrum za žrebe nujen?
++ Vsebuje protitelesa.
++ Pomaga pri izločanju mekonija.
+- Vsebuje veliko vlaknin.
+- Nadomesti potrebo po vodi v prvem letu.
+! Žrebe se rodi skoraj brez lastnih protiteles.
+? Kaj podpira kakovost kopit?
++ biotin in cink
+- več žit
+- manj vode
+- vitamin K in natrij
+! Preveč žit kopitom škoduje.
+
+# Prežvekovalci
+? Kateri je pravi želodec prežvekovalcev?
++ siriščnik
+- vamp
+- kapica
+- prebiralnik
+! Ostali trije so predželodci.
+? Izračunajte zaužito suho snov krave: 650 kg, 20 kg mleka (0,02 · TM + 0,2 · M).
+= 17 | 0.1 | kg
+! 13 + 4 = 17 kg SS na dan.
+? Krava 650 kg potrebuje za vzdrževanje 37,8 MJ NEL in 3,17 MJ na liter mleka. Koliko potrebuje pri 20 L?
+= 101.2 | 0.3 | MJ
+! 37,8 + 20 · 3,17 = 101,2 MJ.
+? Krava potrebuje 360 g PSB za vzdrževanje in 60 g na liter mleka. Koliko potrebuje pri 20 L?
+= 1560 | 1 | g
+! 360 + 1200 = 1560 g.
+? Kaj omogoči, da mleko teče neposredno v siriščnik?
++ požiralnikov žleb
+- prebiralnik
+- vamp
+- kapica
+! Zapre se pri pravilnem napajanju s primerno toplim mlekom.
+? Koliko kolostruma naj tele dobi v prvih 12 urah?
++ okoli 4 L
+- okoli 0,5 L
+- okoli 10 L
+- nič, dovolj je voda
+! Prvi obrok v 2 urah po rojstvu.
+? Kakšno krmo dobi presušena krava na začetku?
++ revno, predvsem voluminozno
+- veliko močnih krmil
+- samo mleko
+- samo melaso
+! Močna krmila začnemo dodajati 2–3 tedne pred telitvijo.
+? Kaj dobimo, ko od presnovne energije odštejemo toploto?
++ neto energijo
+- bruto energijo
+- prebavljivo energijo
+- energijo metana
+! Za krave molznice jo izražamo kot NEL.
+? Katera trditev o lamah in alpakah je pravilna?
++ Imajo tri želodčne oddelke.
+- Imajo štiri želodčne oddelke.
+- Nimajo fermentacije.
+- So strogi mesojedi.
+! Oddelki so C1, C2 in C3, zato so lažni prežvekovalci.
+
+# Prašiči
+? Kako dolgo traja brejost svinje?
++ 3 mesece, 3 tedne in 3 dni
+- 2 meseca in 2 tedna
+- 5 mesecev
+- 9 mesecev
+! Približno 114 dni.
+? Katera krmna mešanica ima največ beljakovin?
++ predštarter
+- štarter
+- BEK-1
+- BEK-2
+! Predštarter okoli 22,8 %, štarter 20 %, BEK-1 16,9 %, BEK-2 15,8 %.
+? Kaj je konverzija krme?
++ količina krme za 1 kg prirasta
+- dnevni prirast v gramih
+- delež beljakovin v krmi
+- hitrost prebave
+! Pri prašičih naj bo manjša od 3 : 1.
+? Prašič poje 210 kg krme in priraste 75 kg. Kolikšna je konverzija?
+= 2.8 | 0.05 |
+! 210 / 75 = 2,8 kg krme na kg prirasta.
+? Zakaj pujskom kmalu po rojstvu damo železo?
++ ker ga s svinjskim mlekom dobijo premalo
+- ker pospeši rast zob
+- ker nadomesti kolostrum
+- ker zavre rast bakterij v mleku
+! Rodijo se z majhnimi zalogami in hitro rastejo, zato jim grozi anemija.
+? Zakaj svinja na dan prasitve ne dobi obroka?
++ da preprečimo zaprtje in olajšamo porod
+- da se poveča količina mleka isti dan
+- da hitreje shujša
+- da pujski dobijo več krme
+! Zmanjšamo tudi tveganje za vnetje rodil in mlečne žleze.
+? Zakaj je krmljenje s pomijami iz gostinstva prepovedano?
++ zaradi prenosa prašičje kuge
+- zaradi preveč vlaknin
+- zaradi premalo vode
+- zaradi fitoestrogenov
+! Virus lahko preživi v mesnih ostankih.
+
+# Čiščenje in dezinfekcija
+? Kaj je deratizacija?
++ zatiranje glodavcev
+- zatiranje insektov
+- uničevanje mikroorganizmov
+- odstranjevanje vodnega kamna
+! Zatiranje insektov je dezinsekcija.
+? Zakaj beljakovinske nečistoče najprej speremo s hladno ali mlačno vodo?
++ Nad 50 °C koagulirajo.
+- V hladni vodi se karamelizirajo.
+- Topijo se samo v hladni kislini.
+- Vroča voda jih spremeni v vodni kamen.
+! Koagulirane se težko odstranijo.
+? S čim odstranimo vodni in mlečni kamen?
++ s kislim sredstvom
+- z alkalnim sredstvom
+- z lipazo
+- s hladno vodo
+! Alkalna sredstva odstranjujejo maščobe in beljakovine.
+? Kaj je prva stopnja nastajanja biofilma?
++ molekularna adsorpcija na površino
+- tvorba eksopolisaharidne plasti
+- sproščanje bakterij v okolico
+- rast kolonij
+! Sledijo adhezija, rast in zaščitna plast.
+? Zakaj je treba površino pred dezinfekcijo osušiti?
++ Voda razredči razkužilo.
++ Voda v porah ovira dostop razkužila.
+- Suha površina bolj veže bakterije.
+- Razkužilo z vodo eksplodira.
+! Osuševanje tudi samo zmanjša število nekaterih bakterij.
+? Kaj izmerimo z bioluminiscenco?
++ snažnost površine
+- natančno število bakterij
+- vrsto bakterije
+- trdoto vode
+! Metoda zazna organske ostanke, ne le bakterij.
+? Kje so krtačni stroji posebej primerni?
++ kjer ne sme nastajati aerosol
+- kjer potrebujemo veliko pene na stropu
+- v notranjosti cevi
+- na strmih stenah
+! Porabijo tudi manj vode in ne povzročajo kondenza.
+
+# Molža
+? Koliko somatskih celic v mL je meja za surovo kravje mleko v EU?
++ 400.000
+- 100.000
+- 200.000
+- 1.000.000
+! Nad 200.000 že sumimo na okužbo vimena.
+? Kateri povzročitelj mastitisa je kužen, torej se prenaša med kravami?
++ Staphylococcus aureus
+- Escherichia coli
+- Streptococcus uberis
+- Klebsiella
+! Kužna sta še Streptococcus agalactiae in Mycoplasma bovis; drugi našteti so okoljski.
+? Kaj je značilno za subklinični mastitis?
++ povečano število somatskih celic brez vidnih znakov
+- vročina in otečeno vime
+- krvavo mleko
+- odsotnost okužbe
+! Zato je redno spremljanje celic pomembno.
+? Kaj povzroča hiperkeratozo seskov?
++ slepa molža
++ premočan vakuum
++ predolga molža
+- razkuževanje seskov po molži
+! Vzrok je lahko tudi neustrezna sesna guma.
+? Zakaj nastane bimodalna molža?
++ Premalo priprave vimena, oksitocin še ne deluje.
+- Vakuum je izklopljen.
+- Krava ima preveč mleka v cisterni.
+- Uporabljen je molzni robot.
+! Najprej izteče cisternsko mleko, alveolarno pride z zamikom.
+? Kolikšno je število pulzov na minuto pri govedu?
++ 57–63
+- 20–30
+- 90–100
+- 120–140
+! Pri drobnici je okoli 90.
+? Na koliko časa je treba pregledati molzni stroj?
++ na 6 mesecev
+- na 2 leti
+- na 5 let
+- vsak dan pri serviserju
+! Letno dela okoli 1460 ur.
+? V katerem molzišču stojijo krave poševno v skupini?
++ ribja kost
+- tandem
+- vrtiljak
+- side by side
+! Kot je približno 30–35°.
+? V skupnem vzorcu mleka je preveč koliformnih bakterij. Kaj je najverjetnejši vzrok?
++ slaba priprava vimena in higiena
+- premrzlo hlajenje
+- premalo somatskih celic
+- premalo vode v krmi
+! Povečano število termodurnih bakterij kaže na slabo pranje stroja.
+
+# Voda
+? Katera temperatura vode je primerna za krave molznice?
++ 14–16 °C
+- 2–4 °C
+- 25–30 °C
+- 36 °C
+! Drugo govedo 8–12 °C, sesna teleta 36 °C.
+? Kateri pH naj ima voda za napajanje?
++ 6,0–8,5
+- 3,0–5,0
+- 9,0–11,0
+- 4,5–5,5
+! Pod 6 povzroča korozijo, nad 8 se nabira vodni kamen.
+? Kaj določa trdoto vode?
++ kalcijeve in magnezijeve soli
+- natrijeve in kalijeve soli
+- železo in mangan
+- raztopljeni kisik
+! Trda voda zmanjša učinek detergentov.
+? Zakaj je v steklenički za vzorec klorirane vode natrijev tiosulfat?
++ veže klor
+- ubije bakterije
+- obarva vodo
+- zniža trdoto vode
+! Klor bi sicer uničeval bakterije tudi v vzorcu in dal lažno negativen izid.
+? Po čem ima okus voda z veliko MgSO₄?
++ po grenkem
+- po slanem
+- po sladkem
+- po kovini
+! Slan okus dajeta NaCl in KCl, kovinskega pa železo.
+? Kakšno je zaporedje pri nitrifikaciji?
++ amoniak → nitrit → nitrat
+- nitrat → nitrit → amoniak
+- nitrit → amoniak → nitrat
+- amoniak → nitrat → dušik
+! Proces porablja kisik.

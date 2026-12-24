@@ -1,0 +1,453 @@
+# Zgodovina in izvor življenja
+? Kdo je prvi uporabil izraz »celica«?
++ Hooke
+- van Leeuwenhoek
+- Virchow
+- Brown
+! V delu Micrographia (1665) je opisal pluto.
+? Kaj je trdil Virchow?
++ Vsaka celica nastane iz celice.
+- Življenje nastane iz prajuhe.
+- Rastline so zgrajene iz celic.
+- Jedro vsebuje kromosome.
+! »Omnis cellula e cellula«, 1858.
+? Kaj je Brown opisal leta 1833?
++ jedro
+- mitohondrij
+- Golgijev aparat
+- bakterije
+! Bakterije je prvi opazoval van Leeuwenhoek.
+? Kaj je pokazal Millerjev poskus?
++ Iz preprostih plinov lahko nastanejo aminokisline.
+- Iz mesa spontano nastanejo muhe.
+- DNA nosi dedno informacijo.
+- Mitohondriji izvirajo iz bakterij.
+! Uporabil je CH₄, NH₃, H₂, vodno paro in električne iskre.
+? Kaj podpira endosimbiontsko teorijo o mitohondrijih?
++ lastna krožna DNA
++ ribosomi, podobni bakterijskim
++ dvojna membrana
+- lastna jedrna ovojnica
+! Delijo se tudi podobno kot bakterije.
+? Zakaj je RNA kandidatka za prvo dedno molekulo?
++ Nosi informacijo in lahko katalizira reakcije.
+- Je stabilnejša od DNA.
+- Vsebuje več aminokislin.
+- Ne potrebuje nukleotidov.
+! Katalitične RNA imenujemo ribocimi.
+? Kaj je eden od argumentov, da SpudCell še ni prava živa celica?
++ Ne sintetizira lastnih ribosomov.
+- Ne vsebuje DNA.
+- Nima lipidne membrane.
+- Ne more rasti.
+! Raste, podvaja DNA in se deli, nima pa popolnoma samostojne presnove.
+
+# Metode
+? Kolikšna je ločljivost običajnega svetlobnega mikroskopa?
++ okoli 200 nm
+- okoli 2 nm
+- okoli 2 µm
+- okoli 0,2 nm
+! Omejuje jo uklon svetlobe.
+? S katerim mikroskopom najbolje prikažemo površino celice v 3D-videzu?
++ SEM
+- TEM
+- faznokontrastnim
+- polarizacijskim
+! TEM pokaže notranjo zgradbo v tankih rezinah.
+? Kaj je Hayflickova meja?
++ omejeno število delitev normalnih celic
+- najmanjša ločljivost mikroskopa
+- največja gostota celic v kulturi
+- najvišja temperatura rasti celic
+! Običajno 30–50 delitev.
+? Iz katerega tkiva izvirajo celice HeLa?
++ iz raka materničnega vratu
+- iz jajčnika hrčka
+- iz ledvice psa
+- iz ledvice opice
+! CHO je jajčnik hrčka, MDCK ledvica psa, COS-7 ledvica opice.
+? Kaj je organoid?
++ tridimenzionalna kultura, podobna organu
+- umetni organel v bakteriji
+- mrtva celica v kulturi
+- plazmid z več geni
+! Tkivo posnema bolje kot enoslojna kultura.
+
+# Prokarionti, evkarionti, virusi
+? Katera lastnost velja za bakterije?
++ nukleoid brez ovojnice
+- ribosomi 80S v citosolu
+- mitohondriji
+- mitoza
+! Ribosomi bakterij so 70S, delijo se s cepitvijo.
+? Po čem se arheje ločijo od bakterij?
++ Imajo etrsko vezane membranske lipide.
+- Imajo peptidoglikan z NAM.
+- Imajo jedro.
+- Nimajo ribosomov.
+! Estrsko vezani lipidi so značilni za bakterije in evkarionte.
+? Zakaj virusov ne štejemo med celice?
++ Nimajo lastne presnove in ribosomov.
+- Nimajo nukleinske kisline.
+- Nimajo proteinov.
+- So večji od bakterij.
+! Razmnožujejo se le v gostiteljski celici.
+? Kakšno je okolje v citosolu?
++ reducirajoče, pH okoli 7
+- oksidirajoče, pH okoli 5
+- reducirajoče, pH okoli 5
+- oksidirajoče, pH okoli 8,5
+! Reducirajoče okolje vzdržuje predvsem glutation.
+
+# Membrana
+? Na kateri strani plazmaleme je v zdravi celici fosfatidilserin?
++ na citosolni (P-list)
+- na zunanji (E-list)
+- enako na obeh
+- samo v kaveolah
+! Pojav na zunanji strani je znak apoptoze.
+? Kje so proteini z GPI-sidrom?
++ na zunanji strani membrane
+- na citosolni strani membrane
+- v jedrni lamini
+- v matriksu mitohondrija
+! Prenilirani in miristoilirani proteini so na citosolni strani.
+? Kaj naredi flipaza?
++ prenaša fosfolipide z zunanje na citosolno stran
+- prenaša fosfolipide s citosolne na zunanjo stran
+- meša lipide v obe smeri brez ATP
+- cepi fosfolipide
+! V nasprotno smer deluje flopaza, brez ATP pa skramblaza.
+? Kaj je značilno za lipidne rafte?
++ veliko holesterola in sfingolipidov
+- veliko nenasičenih maščobnih kislin
+- odsotnost proteinov
+- velika fluidnost
+! So bolj urejeni od okolice in pomembni za signalizacijo.
+? Kaj velja za lateralno difuzijo v membrani?
++ Lipidi se gibljejo hitreje od proteinov.
+- Proteini se gibljejo hitreje od lipidov.
+- Oboji mirujejo.
+- Gibljejo se samo ob porabi ATP.
+! Lipidi okoli 10⁻⁸ cm²/s, proteini so lahko precej počasnejši.
+
+# Transport skozi membrano
+? Kaj prenaša SGLT1?
++ glukozo skupaj z Na⁺
+- glukozo brez ionov
+- Na⁺ v zameno za K⁺
+- Ca²⁺ v ER
+! Je sekundarni aktivni simport v črevesu.
+? Katera ATPaza praviloma sintetizira ATP?
++ tipa F
+- tipa P
+- tipa V
+- ABC
+! Tip V porablja ATP za črpanje H⁺ v lizosome.
+? V katero skupino spada SERCA?
++ P-ATPaze
+- V-ATPaze
+- F-ATPaze
+- ABC-prenašalci
+! Med delovanjem se fosforilira; prenaša Ca²⁺ v ER.
+? Zakaj je ivermektin nevaren psom z mutacijo MDR1?
++ P-glikoprotein ga ne izloča iz možganov.
+- Jetra ga pretvorijo v kislino.
+- Zavre Na⁺/K⁺-ATPazo v srcu.
+- Razgradi hemoglobin.
+! P-glikoprotein je ABC-prenašalec v krvno-možganski pregradi.
+? Kaj povzroči depolarizacijo pri akcijskem potencialu?
++ vdor Na⁺
+- izstop K⁺
+- vdor Cl⁻
+- izstop Ca²⁺
+! Repolarizacijo povzroči izstop K⁺.
+? Kolikšen je tipični mirovni potencial nevrona?
+= -70 | 5 | mV
+! Prag je okoli −55 mV, vrh okoli +40 mV.
+? Katera trditev o ionskih kanalih je pravilna?
++ Prenašajo ione po elektrokemijskem gradientu.
+- Za vsak ion porabijo en ATP.
+- So počasnejši od prenašalcev.
+- Prepuščajo vse molekule.
+! So selektivni in zelo hitri.
+
+# Organeli
+? Kateri lipid je značilen za notranjo mitohondrijsko membrano?
++ kardiolipin
+- holesterol
+- sfingomielin
+- GPI
+! Podobno kot v bakterijski membrani.
+? Skozi kateri kompleks vstopajo proteini čez zunanjo mitohondrijsko membrano?
++ TOM
+- Pex5
+- SRP
+- importin
+! Notranjo membrano prečkajo skozi TIM.
+? Katera signalna sekvenca vodi proteine v peroksisom?
++ SKL (PTS1)
+- KDEL
+- NLS
+- manoza-6-fosfat
+! Prepozna jo receptor Pex5.
+? Kateri encim razgradi H₂O₂ v peroksisomih?
++ katalaza
+- kisla fosfataza
+- ATP-sintaza
+- Na⁺/K⁺-ATPaza
+! Pri tem nastaneta voda in kisik.
+? Kako nastane kislo okolje v lizosomih?
++ V-ATPaza črpa H⁺ v lizosom.
+- F-ATPaza črpa H⁺ iz lizosoma.
+- V lizosomu nastaja HCl.
+- CO₂ se raztaplja v lizosomu.
+! pH je okoli 5, kar je optimum kislih hidrolaz.
+? Kateri proteini nastajajo na prostih ribosomih?
++ citosolni
++ jedrni
+- sekretorni
+- lizosomske hidrolaze
+! Sekretorni, membranski in lizosomski nastajajo na zrnatem ER.
+? Kaj prepozna SRP?
++ signalno zaporedje nastajajočega proteina
+- kapo na mRNA
+- manozo-6-fosfat
+- jedrni lokalizacijski signal
+! Ribosom nato usmeri na membrano ER.
+? Kateri procesi potekajo v gladkem ER?
++ sinteza lipidov
++ razstrupljanje
++ shranjevanje Ca²⁺
+- sinteza sekretornih proteinov
+! Sekretorni proteini nastajajo na zrnatem ER.
+
+# Mešičkasti transport
+? Katera obloga vodi mešičke iz ER v Golgijev aparat?
++ COPII
+- COPI
+- klatrin
+- kaveolin
+! COPI vodi v obratno smer.
+? Kaj je naloga zaporedja KDEL?
++ vrne protein v ER
+- usmeri protein v jedro
+- usmeri protein v lizosom
+- sproži izločanje proteina
+! Receptor KDEL ga ujame v Golgijevem aparatu.
+? Kaj usmeri hidrolaze v lizosom?
++ manoza-6-fosfat
+- ubikvitin
+- GPI-sidro
+- palmitinska kislina
+! Oznaka nastane v *cis* delu Golgijevega aparata.
+? Kateri proteini omogočijo zlitje mešička s tarčno membrano?
++ SNARE
+- klatrin
+- importini
+- integrini
+! v-SNARE je na mešičku, t-SNARE na tarči.
+? Kako nastanejo eksosomi?
++ z zlitjem multivezikularnega telesca s plazmalemo
+- z brstenjem jedrne ovojnice
+- z razpadom celice ob nekrozi
+- z odcepitvijo mitohondrija
+! Merijo 30–200 nm.
+? Kaj je transcitoza?
++ prenos snovi skozi celico z ene strani na drugo
+- zlitje dveh lizosomov
+- prenos snovi med celicama skozi zevno stičnico
+- razgradnja lastnih organelov
+! Tako se prenašajo npr. protitelesa IgG.
+? Katera proteina sta značilna za klatrinsko endocitozo?
++ AP-2 in dinamin
+- COPI in Rab7
+- KDEL in SRP
+- lamin in importin
+! AP-2 poveže klatrin s tovorom, dinamin mešiček odščipne.
+? Kaj velja za regulirano eksocitozo?
++ Sproži jo signal, pogosto porast Ca²⁺.
+- Poteka stalno v vseh celicah.
+- Ne potrebuje mešičkov.
+- Poteka samo v jedru.
+! Stalno poteka konstitutivna eksocitoza.
+
+# Citoskelet
+? Kateri filamenti niso polarni?
++ intermediarni
+- aktinski
+- mikrotubuli
+- nobeni
+! Zgrajeni so iz simetričnih tetramerov.
+? Kam praviloma potuje kinezin?
++ proti + koncu mikrotubula
+- proti − koncu mikrotubula
+- po aktinu k jedru
+- po intermediarnih filamentih
+! Dinein potuje proti − koncu.
+? Kateri intermediarni filament je značilen za epitelij?
++ keratin
+- vimentin
+- dezmin
+- lamin
+! Vimentin je v mezenhimskih, dezmin v mišičnih celicah.
+? Kako citohalazin vpliva na aktin?
++ zavre polimerizacijo
+- stabilizira filament
+- pospeši fosforilacijo
+- veže se na tubulin
+! Filamente stabilizira faloidin.
+? Kateri nukleotid veže tubulin?
++ GTP
+- ATP
+- cAMP
+- UTP
+! Aktin veže ATP.
+? Kateri motorni protein poganja gibanje migetalk?
++ dinein
+- kinezin
+- miozin
+- dinamin
+! Povzroči drsenje sosednjih dvojčkov mikrotubulov.
+? Kateri proteini gradijo tesno stičnico?
++ okludin in klavdin
+- koneksini
+- integrini
+- kadherini in keratin
+! Koneksini gradijo zevno stičnico.
+
+# Signalizacija
+? Kako imenujemo signalizacijo, pri kateri snov deluje na sosednje celice?
++ parakrina
+- endokrina
+- avtokrina
+- nevroendokrina
+! Endokrini signali potujejo po krvi, avtokrini delujejo na isto celico.
+? Kaj pomeni majhen K_{d}?
++ veliko afiniteto liganda do receptorja
+- majhno afiniteto liganda do receptorja
+- veliko število receptorjev
+- hitro razgradnjo liganda
+! K_{d} je koncentracija, pri kateri je zasedena polovica receptorjev.
+? Kaj naredi protein Gs?
++ aktivira adenilat ciklazo
+- zavre adenilat ciklazo
+- aktivira fosfolipazo C
+- odpre kanal za Na⁺
+! Zviša se cAMP, ki aktivira PKA.
+? Kateri sporočevalki nastaneta z delovanjem fosfolipaze C?
++ IP₃
++ DAG
+- cAMP
+- cGMP
+! IP₃ sprosti Ca²⁺ iz ER, DAG aktivira PKC.
+? Kaj se zgodi ob aktivaciji receptorja 7TM s proteinom G?
++ Podenota α zamenja GDP za GTP.
+- Podenota α zamenja GTP za GDP.
+- Receptor razpade.
+- Podenota β veže cAMP.
+! Signal ugasne, ko podenota α hidrolizira GTP.
+? Kakšen receptor je nikotinski receptor za acetilholin?
++ ionski kanal, odvisen od liganda
+- receptor, sklopljen s proteinom G
+- tirozin kinaza
+- jedrni receptor
+! Vdor Na⁺ povzroči depolarizacijo.
+? Kateri hormon deluje prek jedrnih oziroma znotrajceličnih receptorjev?
++ kortizol
+- inzulin
+- adrenalin
+- glukagon
+! Lipofilni hormoni prehajajo membrano.
+? Kaj sledi fosforilaciji aktiviranega receptorja 7TM?
++ vezava arestina in internalizacija
+- povečana občutljivost za ligand
+- vstop receptorja v jedro
+- sinteza novega liganda
+! Tako se celica desenzitizira.
+
+# Jedro in celični ciklus
+? Kaj prepozna importin?
++ NLS
+- KDEL
+- SKL
+- poli-A-rep
+! NLS je bogat z lizinom in argininom.
+? Kje je koncentracija Ran-GTP največja?
++ v jedru
+- v citosolu
+- v ER
+- v mitohondriju
+! GEF je v jedru, GAP v citosolu. To določa smer transporta.
+? V kateri fazi se DNA podvoji?
++ S
+- G₁
+- G₂
+- M
+! Po fazi S ima vsak kromosom dve sestrski kromatidi.
+? Kateri kompleks sproži vstop v mitozo?
++ ciklin B – Cdk1
+- ciklin D – Cdk4
+- ciklin E – Cdk2
+- ciklin A – Cdk2
+! Povzroči tudi razpad jedrne ovojnice.
+? Kaj se zgodi, ko je Rb fosforiliran?
++ Sprosti E2F in celica nadaljuje v fazo S.
+- Veže E2F in ustavi ciklus.
+- Celica takoj vstopi v mitozo.
+- Rb postane ciklin.
+! Fosforilira ga ciklin D – Cdk4/6, nato še ciklin E – Cdk2.
+? Kateri zaviralec nastane po aktivaciji p53?
++ p21
+- p16
+- Cdc25
+- E2F
+! p21 zavre ciklinske kinaze, da se DNA lahko popravi.
+? Kaj naredi Cdc25?
++ aktivira Cdk1 z defosforilacijo
+- zavre Cdk1 s fosforilacijo
+- razgradi ciklin B
+- prereže kohezin
+! Zaviralno fosforilacijo doda kinaza Wee1.
+? Kaj je značilno za senescentno celico?
++ Trajno se ne deli, a ostane presnovno aktivna.
+- Nenadzorovano se deli.
+- Takoj razpade z vnetjem.
+- Nima jedra.
+! Pogost označevalec je β-galaktozidaza.
+
+# Mitoza in mejoza
+? Diploidna celica ima 2n = 38 kromosomov (prašič). Koliko jih ima spermatida?
+= 19 | 0 |
+! Mejoza število kromosomov razpolovi.
+? Kaj se loči v anafazi mejoze I?
++ homologna kromosoma
+- sestrski kromatidi
+- centriola
+- jedrci
+! Sestrski kromatidi se ločita v anafazi II.
+? Kaj sproži prehod iz metafaze v anafazo?
++ APC/C povzroči razgradnjo sekurina
+- fosforilacija laminov
+- vezava E2F na DNA
+- podvojitev centriolov
+! Sproščena separaza prereže kohezin.
+? Kaj povečuje genetsko raznolikost gamet?
++ crossing-over
++ naključna razporeditev homolognih kromosomov
+- citokineza
+- podvojitev DNA pred mejozo
+! Oboje poteka v mejozi I.
+? Iz katerega organela nastane akrosom?
++ iz Golgijevega aparata
+- iz mitohondrija
+- iz jedrca
+- iz peroksisoma
+! Vsebuje encime za prodor v jajčno celico.
+? Kaj je spermiogeneza?
++ preoblikovanje spermatide v spermij
+- množitev spermatogonijev
+- prva mejotska delitev
+- zorenje oocita
+! Med njo ni delitve celic.

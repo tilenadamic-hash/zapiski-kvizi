@@ -1,0 +1,367 @@
+# Encimi in kinetika
+? Kako encim pospeši reakcijo?
++ zniža aktivacijsko energijo
+- poveča negativni ΔG
+- premakne ravnotežje k produktom
+- zviša temperaturo raztopine
+! ΔG in ravnotežna konstanta ostaneta enaki.
+? Kaj je holoencim?
++ apoencim s kofaktorjem
+- encim brez kofaktorja
+- neaktivna predstopnja encima
+- encim, vezan na inhibitor
+! Neaktivna predstopnja je cimogen.
+? Kdo je predlagal model inducirane prilagoditve?
++ Koshland
+- Fischer
+- Michaelis
+- Monod
+! Fischer je leta 1890 predlagal model ključa in ključavnice.
+? Kaj encim najmočneje veže?
++ prehodno stanje
+- produkt
+- topilo
+- denaturiran substrat
+! Zato so analogi prehodnega stanja zelo močni inhibitorji.
+? V kateri razred spada heksokinaza?
++ transferaze
+- hidrolaze
+- liaze
+- ligaze
+! Prenese fosfatno skupino z ATP na glukozo.
+? Iz katerega vitamina nastane NAD⁺?
++ niacina (B3)
+- tiamina (B1)
+- riboflavina (B2)
+- biotina (B7)
+! Riboflavin je del FAD, tiamin del TPP.
+? Kateri koencim sodeluje pri transaminaciji?
++ piridoksal fosfat
+- biotin
+- tetrahidrofolat
+- koencim A
+! PLP nastane iz vitamina B6.
+? Kaj je K_{M}?
++ [S], pri kateri je hitrost polovica V_{max}
+- največja hitrost reakcije
+- [S], pri kateri je hitrost enaka V_{max}
+- število pretvorb na sekundo
+! Število pretvorb na aktivno mesto na sekundo je k_{cat}.
+? Encim ima V_{max} 100 µmol/min in K_{M} 2 mM. Kolikšna je hitrost pri [S] = 6 mM?
+= 75 | 0.5 | µmol/min
+! v = 100 · 6 / (2 + 6) = 75.
+? Kaj na diagramu Lineweaver–Burk pomeni presek z osjo x?
++ −1/K_{M}
+- 1/V_{max}
+- K_{M}/V_{max}
+- V_{max}
+! 1/V_{max} je presek z osjo y, K_{M}/V_{max} pa naklon.
+? Kako kompetitivni inhibitor spremeni kinetiko?
++ K_{M} se poveča, V_{max} ostane enaka
+- K_{M} ostane enak, V_{max} se zmanjša
+- oba se zmanjšata
+- oba se povečata
+! Inhibitor tekmuje za aktivno mesto, zato ga velika [S] izpodrine.
+? Pri kateri inhibiciji se inhibitor veže samo na kompleks ES?
++ akompetitivni
+- kompetitivni
+- čisti nekompetitivni
+- ireverzibilni
+! K_{M} in V_{max} se zmanjšata v enakem razmerju, premice na diagramu Lineweaver–Burk so vzporedne.
+? Kaj je malonat glede na sukcinat dehidrogenazo?
++ kompetitivni inhibitor
+- substrat
+- alosterični aktivator
+- ireverzibilni inhibitor
+! Po zgradbi je podoben sukcinatu.
+? Katere snovi delujejo kot ireverzibilni inhibitorji?
++ DIPF
++ penicilin
++ aspirin
+- malonat
+! Malonat je reverzibilen kompetitivni inhibitor.
+? Kateri antidot reaktivira acetilholinesterazo po zastrupitvi z organofosfati?
++ PAM
+- puromicin
+- malonat
+- 2,3-BPG
+! PAM odstrani fosforilno skupino s serina v aktivnem mestu.
+
+# Regulacija in hemoglobin
+? Kakšna je kinetična krivulja alosteričnega encima?
++ sigmoidna
+- hiperbolična
+- linearna
+- vodoravna
+! Oblika S je posledica kooperativnosti med podenotami.
+? Kaj predpostavlja model MWC?
++ Vse podenote preidejo med T in R hkrati.
+- Podenote se spreminjajo druga za drugo.
+- Encim ima samo eno podenoto.
+- Vezava substrata je ireverzibilna.
+! Zaporedne spremembe opisuje Koshlandov model.
+? Kaj premakne krivuljo vezave O₂ na hemoglobin v desno?
++ znižanje pH
++ povečan 2,3-BPG
++ povišana temperatura
+- znižan CO₂
+! Premik v desno pomeni manjšo afiniteto in lažjo oddajo kisika tkivom.
+? Kako 2,3-BPG vpliva na hemoglobin?
++ stabilizira stanje T
+- stabilizira stanje R
+- oksidira hem v Fe³⁺
+- razcepi podenote
+! Zato se kisik lažje sprosti.
+? Kaj velja za glikogen fosforilazo a?
++ Je fosforilirana in aktivna.
+- Je defosforilirana in aktivna.
+- Je fosforilirana in neaktivna.
+- Je cimogen.
+! Oblika b je praviloma manj aktivna in defosforilirana.
+? Kaj je tripsinogen?
++ cimogen
+- izoencim
+- koencim
+- alosterični aktivator
+! Aktivira se s cepitvijo peptidne vezi v tankem črevesu.
+? Zakaj ima mioglobin hiperbolično krivuljo vezave O₂?
++ Ima samo eno podenoto.
+- Nima hema.
+- Veže 2,3-BPG.
+- Ima štiri podenote.
+! Brez več podenot ni kooperativnosti.
+
+# DNA in RNA
+? DNA vsebuje 30 % adenina. Koliko odstotkov je gvanina?
+= 20 | 0.1 | %
+! A = T = 30 %, ostane 40 % za G + C, torej G = 20 %.
+? Katera oblika DNA je levosučna?
++ Z
+- A
+- B
+- nobena
+! Obliki A in B sta desnosučni.
+? Kaj je hiperkromni učinek?
++ povečanje absorpcije pri 260 nm ob denaturaciji DNA
+- povečanje absorpcije pri 280 nm ob zvijanju proteina
+- zmanjšanje absorpcije ob razpadu nukleotidov
+- obarvanje kromosomov z bazičnimi barvili
+! V dvojni vijačnici naložene baze absorbirajo manj kot v enojni verigi.
+? Kaj zviša tališče DNA (T_{m})?
++ večji delež parov G–C
+- večji delež parov A–T
+- nižja ionska moč
+- krajša veriga
+! Par G–C ima tri vodikove vezi in močnejše nalaganje.
+? Kolikšen je premer DNA oblike B?
++ 2 nm
+- 0,2 nm
+- 20 nm
+- 200 nm
+! En obrat meri 3,4 nm in ima 10–10,5 baznih parov.
+? Kaj gradi jedro nukleosoma?
++ oktamer histonov H2A, H2B, H3 in H4
+- oktamer histona H1
+- tetramer DNA-polimeraze
+- snRNP in mRNA
+! Okoli njega je ovitih približno 146 bp DNA; H1 veže povezovalno DNA.
+? Katere RNA je v celici največ?
++ rRNA
+- mRNA
+- tRNA
+- snRNA
+! Približno: rRNA 80 %, tRNA 15 %, mRNA 5 %.
+? Kakšne konce naredi EcoRI?
++ lepljive s previsom 5′-AATT
+- tope
+- lepljive s previsom 3′-GGCC
+- konce brez fosfata in OH
+! Prepozna GAATTC in reže med G in A.
+
+# Replikacija in mutacije
+? Kaj sta dokazala Meselson in Stahl?
++ Replikacija je semikonzervativna.
+- Gen je zaporedje aminokislin.
+- DNA nastaja v smeri 3′→5′.
+- RNA nastaja iz proteina.
+! Uporabila sta izotopa ¹⁵N in ¹⁴N.
+? V kateri smeri DNA-polimeraza podaljšuje verigo?
++ 5′→3′
+- 3′→5′
+- v obeh smereh
+- odvisno od matrice
+! Nove nukleotide dodaja na prosti 3′-OH.
+? Kateri encim pri *E. coli* odstrani RNA-začetnike?
++ DNA-polimeraza I
+- DNA-polimeraza III
+- primaza
+- helikaza
+! Ima eksonukleazno aktivnost 5′→3′ in vrzel sproti zapolni.
+? Kaj poveže Okazakijeve fragmente?
++ DNA-ligaza
+- topoizomeraza
+- primaza
+- telomeraza
+! Tvori fosfodiestrsko vez med 3′-OH in 5′-fosfatom.
+? Kaj je telomeraza?
++ reverzna transkriptaza z lastno RNA-matrico
+- RNA-polimeraza brez matrice
+- endonukleaza, ki reže telomere
+- proteaza v jedru
+! Podaljšuje konce linearnih kromosomov.
+? Kaj povzroči dušikasta kislina (HNO₂)?
++ deaminacijo citozina v uracil
+- timinske dimere
+- interkalacijo med baze
+- metilacijo adenina
+! Timinske dimere povzroči UV, interkalira pa etidijev bromid.
+? Kateri encim začne popravljanje z izrezom baze (BER)?
++ DNA-glikozilaza
+- DNA-ligaza
+- fotoliaza
+- telomeraza
+! Odstrani poškodovano bazo, nato AP-endonukleaza prereže ogrodje.
+
+# Transkripcija in zorenje RNA
+? Katera podenota bakterijske RNA-polimeraze prepozna promotor?
++ σ
+- α
+- β
+- ω
+! Po začetku transkripcije se praviloma sprosti.
+? Kakšno je soglasno zaporedje v območju −10?
++ TATAAT
+- TTGACA
+- AATAAA
+- AGGAGG
+! TTGACA je v območju −35, AGGAGG pa je Shine–Dalgarnovo zaporedje.
+? Katera polimeraza prepisuje gene za mRNA pri evkariontih?
++ RNA-polimeraza II
+- RNA-polimeraza I
+- RNA-polimeraza III
+- DNA-polimeraza III
+! Pol I prepisuje večino rRNA, Pol III tRNA in 5S rRNA.
+? Kaj zavre α-amanitin?
++ RNA-polimerazo II
+- peptidil-transferazo
+- DNA-girazo
+- reverzno transkriptazo
+! Je strup zelene mušnice.
+? Kako se začne in konča večina intronov?
++ začne z GU, konča z AG
+- začne z AG, konča z GU
+- začne z AU, konča z GC
+- začne z UA, konča z AA
+! Ti zaporedji prepozna spliceosom.
+? Katere spremembe doživi evkariontska pre-mRNA?
++ dodatek kape na 5′-koncu
++ poliadenilacijo na 3′-koncu
++ izrez intronov
+- dodatek Shine–Dalgarnovega zaporedja
+! Shine–Dalgarnovo zaporedje je značilno za bakterijsko mRNA.
+? Kaj omogoča alternativni splicing?
++ več različnih proteinov iz enega gena
+- hitrejšo replikacijo DNA
+- popravljanje mutacij v DNA
+- translacijo brez ribosomov
+! Različne kombinacije eksonov dajo različne mRNA.
+
+# Translacija
+? Kateri kodoni so stop kodoni?
++ UAA
++ UAG
++ UGA
+- AUG
+! AUG je začetni kodon in kodira metionin.
+? Kaj pomeni, da je genetski kod degeneriran?
++ Eno aminokislino lahko kodira več kodonov.
+- En kodon lahko pomeni več aminokislin.
+- Kodoni se prekrivajo.
+- Kod se s starostjo kvari.
+! Vsak kodon ima en sam pomen.
+? Kje na ribosomu vstopi nova aminoacil-tRNA?
++ na mesto A
+- na mesto P
+- na mesto E
+- na podenoto 30S brez mRNA
+! Na mestu P je peptidil-tRNA, z mesta E izstopi prazna tRNA.
+? Kaj katalizira nastanek peptidne vezi v ribosomu?
++ rRNA
+- ribosomski protein S1
+- aminoacil-tRNA sintetaza
+- mRNA
+! Peptidil-transferaza je ribocim.
+? Kako deluje puromicin?
++ posnema aminoacil-tRNA in predčasno konča verigo
+- zavre RNA-polimerazo
+- se vriva med baze DNA
+- razgradi mRNA
+! Vstopi na mesto A in se vključi v rastočo verigo.
+? Koliko energijsko bogatih vezi se približno porabi za vgradnjo ene aminokisline?
++ 4
+- 1
+- 2
+- 10
+! Dve za aktivacijo (ATP → AMP) in dva GTP pri elongaciji.
+? Kakšni so bakterijski ribosomi?
++ 70S iz podenot 30S in 50S
+- 80S iz podenot 40S in 60S
+- 70S iz podenot 20S in 50S
+- 80S iz podenot 30S in 50S
+! Vrednosti S se ne seštevajo.
+? Kaj označi proteine za razgradnjo v proteasomu?
++ ubikvitin
+- signalni peptid
+- manoza-6-fosfat
+- kapa 7-metilgvanozin
+! Veriga ubikvitina je signal za proteasom 26S.
+
+# Izražanje genov in rekombinantna DNA
+? Kdaj je operon *lac* najbolj izražen?
++ ko je laktoza in ni glukoze
+- ko je glukoza in ni laktoze
+- ko sta prisotni obe
+- ko ni nobene
+! Represor je sproščen, CAP–cAMP pa vezan.
+? Kaj je naravni induktor operona *lac*?
++ alolaktoza
+- glukoza
+- cAMP
+- galaktozidaza
+! Veže se na represor in ga odcepi od operatorja.
+? Kaj kodira gen *lacZ*?
++ β-galaktozidazo
+- permeazo
+- transacetilazo
+- represor
+! *lacY* kodira permeazo, *lacA* transacetilazo, *lacI* represor.
+? Vstavek vstavimo v mesto PstI v pBR322. Katera odpornost se izgubi?
++ proti ampicilinu
+- proti tetraciklinu
+- proti obema
+- proti kanamicinu
+! PstI je v genu za odpornost proti ampicilinu, BamHI pa proti tetraciklinu.
+? Kakšne so rekombinantne kolonije pri modro-beli selekciji?
++ bele
+- modre
+- rdeče
+- zelene
+! Vstavek prekine *lacZ*, zato se X-gal ne razgradi v modri produkt.
+? Kako imenujemo vnos tuje DNA v živalske celice?
++ transfekcija
+- translacija
+- transkripcija
+- transverzija
+! Pri bakterijah govorimo o transformaciji.
+? Zakaj za izražanje človeškega proteina v bakteriji uporabimo cDNA?
++ ker nima intronov
+- ker je daljša od gena
+- ker vsebuje bakterijski promotor
+- ker je enoverižna RNA
+! Bakterije intronov ne izrezujejo. cDNA naredimo iz mRNA z reverzno transkriptazo.
+? Kateri vektor uporabljamo za vnos genov v rastline?
++ Ti-plazmid
+- pBR322
+- fag λ
+- kozmid
+! Izvira iz bakterije *Agrobacterium tumefaciens*.

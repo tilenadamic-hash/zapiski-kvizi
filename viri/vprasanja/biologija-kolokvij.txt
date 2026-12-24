@@ -1,0 +1,363 @@
+# Mikroskop
+? Kateri del mikroskopa zbira svetlobo na preparat?
++ kondenzor
+- revolver
+- okular
+- tubus
+! Kondenzor je pomožni del optičnega sistema pod mizico.
+? Katera dela sta optična dela mikroskopa?
++ objektiv
++ okular
+- revolver
+- objektna mizica
+! Revolver in mizica sta mehanska dela.
+? Izračunajte ločljivost (µm) objektiva z NA 0,65 pri λ = 500 nm.
+= 0.47 | 0.01 | µm
+! d = 0,61 · 0,5 / 0,65 = 0,47 µm.
+? Kako izboljšamo ločljivost mikroskopa?
++ s krajšo valovno dolžino
++ z večjo numerično aperturo
+- z daljšo valovno dolžino
+- z močnejšim okularjem
+! Močnejši okular sliko samo poveča, novih podrobnosti ne pokaže.
+? Kaj pomeni oznaka 0,17 na objektivu?
++ debelino pokrivalke v mm
+- numerično aperturo
+- ločljivost v µm
+- lastno povečavo
+! Dolžina tubusa je običajno označena s 160 (mm).
+? Objektiv ima povečavo 40×, okular 10×. Kolikšna je skupna povečava?
+= 400 | 0 | ×
+! Povečavi zmnožimo.
+? Zakaj uporabljamo imerzijsko olje?
++ Ima večji lomni količnik od zraka, zato poveča NA.
+- Ima manjši lomni količnik od zraka.
+- Obarva preparat.
+- Preprečuje fluorescenco.
+! NA = n · sin α.
+? Slike pri veliki povečavi ni mogoče izostriti. Kaj je verjeten vzrok?
++ Preparat je obrnjen s pokrivalko navzdol.
+- Preparat je obarvan s HE.
+- Zaslonka je popolnoma odprta.
+- Uporabljen je mikrometrski vijak.
+! Podoben učinek imata predebela pokrivalka in umazana leča.
+
+# Oblike celic in jeder
+? Kakšno jedro imajo visokoprizmatične celice?
++ pokončno ovalno
+- podolžno ovalno
+- segmentirano
+- ledvičasto
+! Nizkoprizmatične imajo podolžno ovalno, izoprizmatične kroglasto jedro.
+? V katerem organu smo opazovali izoprizmatične celice?
++ v ledvici
+- v ščitnici
+- v hrbtenjači
+- v debelem črevesu
+! Preparat 36. Nizkoprizmatične smo opazovali v ščitnici (62).
+? Kje leži jedro v skeletnem mišičnem vlaknu?
++ na obrobju
+- v sredini
+- jedra ni
+- v ščetkastem obrobku
+! Vlakno je valjasto in ima veliko jeder. Pri gladki mišici je jedro v sredini.
+? Kakšne so celice gladkih mišic?
++ vretenaste z enim osrednjim jedrom
+- valjaste z več jedri
+- poligonalne z dvema jedroma
+- kroglaste brez jedra
+! Opazovali smo jih v steni debelega črevesa (32).
+? Kaj loči eritrocite ptičev od eritrocitov sesalcev?
++ So ovalni in imajo jedro.
+- So okrogli in brez jedra.
+- Nimajo hemoglobina.
+- Imajo segmentirano jedro.
+! Zreli eritrociti sesalcev nimajo jedra.
+? Kaj je ščetkast obrobek?
++ plast mikrovilov na apikalni površini
+- skupina migetalk
+- gube bazalne plazmaleme
+- plast bazalne membrane
+! Poveča absorpcijsko površino.
+? Kaj so Nisslova telesca v nevronu?
++ zrnati ER z ribosomi
+- lizosomi z lipofuscinom
+- mitohondriji
+- skupki nevrofilamentov
+! Zaradi RNA se bazofilno obarvajo.
+? Katere lastnosti ima hepatocit?
++ poligonalna oblika
++ pogosto dve jedri
++ kroglasto evkromatično jedro
+- jedro na obrobju, potisnjeno zaradi maščobe
+! Obrobno jedro je značilno za belo maščobno celico.
+? Kaj je histološki artefakt?
++ struktura, ki nastane pri izdelavi preparata
+- normalni celični vključek
+- bolezenska sprememba tkiva
+- vrsta barvila
+! Primer je skrčena hrustančna celica v lakuni.
+
+# Barvanja
+? Kakšno je pravilno zaporedje izdelave histološkega preparata?
++ fiksacija → dehidracija → vklapljanje v parafin → rezanje → barvanje
+- barvanje → fiksacija → rezanje → dehidracija → vklapljanje
+- dehidracija → barvanje → fiksacija → rezanje → vklapljanje
+- rezanje → vklapljanje → fiksacija → barvanje → dehidracija
+! Pred vklapljanjem tkivo še presvetlimo, pred barvanjem rezino rehidriramo.
+? Kaj obarva hematoksilin?
++ jedro in ergastoplazmo modro
+- citoplazmo rožnato
+- lipide rdeče
+- glikogen rdečevijolično
+! Hematoksilin veže kisle sestavine; eozin obarva citoplazmo.
+? Kaj dokažemo s Feulgenovo reakcijo?
++ DNA
+- RNA
+- glikogen
+- lipide
+! Kisla hidroliza odcepi purine iz DNA in sprosti aldehide, ki reagirajo s Schiffovim reagentom.
+? Na katero skupino se veže Schiffov reagent?
++ aldehidno
+- karboksilno
+- fosfatno
+- amino
+! Ob vezavi se obarva rdečevijolično.
+? S katero metodo dokažemo glikogen v jetrih?
++ PAS
+- Oil Red O
+- Feulgen
+- ninhidrin–Schiff
+! Perjodova kislina iz sladkorjev naredi aldehide.
+? S čim prikažemo maščobne kapljice?
++ Oil Red O
+- eozin
+- toluidinsko modrilo
+- PAS
+! Lipidi se pri parafinskem postopku raztopijo, zato uporabimo zmrznjene reze.
+? Kaj je metakromazija?
++ obarvanje strukture v drugi barvi, kot jo ima barvilo
+- obarvanje strukture v barvi raztopine
+- barvanje s kislim in bazičnim barvilom
+- izguba barve zaradi svetlobe
+! Značilna je za hrustančno medceličnino in tkivne bazofilce pri toluidinskem modrilu.
+? Kaj uporabimo za selektivno hidrolizo pri Feulgenovi reakciji?
++ 1 M HCl pri 60 °C
+- perjodovo kislino pri 4 °C
+- 1 M NaOH pri 20 °C
+- ninhidrin pri 37 °C
+! HCl odcepi purinske baze iz deoksiriboze.
+
+# Encimi, protitelesa in označevanje
+? Označevalni encim lizosomov je:
++ kisla fosfataza
+- alkalna fosfataza
+- sukcinska dehidrogenaza
+- katalaza
+! SDH je označevalec mitohondrijev, katalaza peroksisomov.
+? Kateri organel prikažemo z reakcijo na SDH?
++ mitohondrij
+- lizosom
+- jedro
+- Golgijev aparat
+! SDH je v notranji mitohondrijski membrani.
+? Kakšno presnovo imajo mišična vlakna tipa I?
++ aerobno, oksidativno
+- anaerobno, glikolitično
+- samo fermentacijo
+- presnove nimajo
+! Vlakna tipa II so bolj glikolitična.
+? Kaj prepozna sekundarno protitelo?
++ primarno protitelo
+- antigen v tkivu
+- DNA v jedru
+- fluorokrom
+! Nosi oznako: encim, fluorokrom ali zlati delec.
+? Katera oznaka je primerna za imunoelektronsko mikroskopijo?
++ zlati delci
+- FITC
+- TRITC
+- GFP
+! Zlato je elektronsko gosto, zato je vidno v TEM.
+? Zeleni in rdeči signal se prekrivata v rumeno. Kaj to pomeni?
++ kolokalizacijo dveh molekul
+- okvaro mikroskopa
+- odsotnost obeh antigenov
+- mrtvo celico
+! Obe molekuli sta na istem mestu v okviru ločljivosti.
+? Kaj pokaže avtoradiografija s ³H-timinom?
++ celice, ki sintetizirajo DNA
+- celice, ki sintetizirajo proteine
+- mrtve celice
+- celice z veliko glikogena
+! Timin se vgradi v DNA v fazi S.
+? Kaj je sonda pri hibridizaciji *in situ*?
++ označena komplementarna nukleinska kislina
+- označeno protitelo
+- substrat encima
+- radioaktivna aminokislina
+! Pokaže mesto določenega zaporedja DNA ali RNA.
+
+# Štetje celic, membrana in Ca²⁺
+? V 4 kvadratih je 35 celic, od tega 3 modre. Kolikšna je viabilnost v odstotkih?
+= 91.4 | 0.2 | %
+! 32/35 = 91,4 %. Modre so mrtve celice.
+? V 4 kvadratih je 32 živih celic, razredčitev je 20×. Koliko živih celic je v 1 mL (v milijonih)?
+= 1.6 | 0.01 | · 10⁶
+! 32/4 · 20 · 10⁴ = 1,6 · 10⁶.
+? Suspenzija ima 1,6 · 10⁶ živih celic/mL. Koliko µL potrebujemo za 100.000 celic?
+= 62.5 | 0.5 | µL
+! 10⁵ / 1,6 · 10⁶ = 0,0625 mL. Za 24 jamic je to 1,5 mL.
+? Katere celice obarva tripansko modrilo?
++ celice s poškodovano membrano
+- žive celice
+- celice v mitozi
+- vse celice enako
+! Žive celice barvila ne prepustijo.
+? Kaj pomeni povečano razmerje F340/F380 pri Fura-2?
++ porast znotrajceličnega Ca²⁺
+- padec znotrajceličnega Ca²⁺
+- odmrtje celic
+- povišan pH
+! Pri 340 nm vzbujamo barvilo z vezanim Ca²⁺, pri 380 nm prosto.
+? Kako deluje tapsigargin?
++ zavre SERCA
+- prenaša Ca²⁺ kot ionofor
+- aktivira protein Gs
+- odstrani holesterol
+! Kalcij počasi uhaja iz ER in se ne more vrniti.
+? Zakaj ionomicin povzroči večji porast Ca²⁺ kot tapsigargin?
++ Omogoči vdor Ca²⁺ tudi iz zunajceličnega prostora.
+- Razgradi mitohondrije.
+- Zavre vse kalcijeve kanale.
+- Poveča število receptorjev.
+! V mediju brez Ca²⁺ bi bil odziv zato manjši.
+? Kateri protein G aktivira receptor GnRH?
++ Gq
+- Gs
+- Gi
+- G12
+! Gq → fosfolipaza C → IP₃ → sprostitev Ca²⁺ iz ER.
+? Kako metil-β-ciklodekstrin vpliva na membrano?
++ odstrani holesterol in razdre rafte
+- doda holesterol
+- zavre dinamin
+- fosforilira receptor
+! Zato oslabi signalizacijo in endocitozo, odvisni od raftov.
+? Kaj pomeni ureditveni parameter S = 1 pri EPR?
++ popolnoma urejene acilne verige
+- popolnoma neurejene verige
+- odsotnost označevalca
+- raztrgano membrano
+! Vrednost 0 pomeni neurejen sistem.
+
+# Ultrastruktura in endocitoza
+? Kateri organel ima lahko kristaloid (nukleoid)?
++ peroksisom
+- lizosom
+- jedrce
+- Golgijev aparat
+! Prisoten je pri živalih, ki imajo urat oksidazo v peroksisomih.
+? Kaj je lipofuscin?
++ neprebavljen ostanek v rezidualnih telescih
+- zaloga glikogena
+- pigment v melanosomih
+- protein jedrne lamine
+! S starostjo se kopiči v dolgoživih celicah.
+? Kaj naredi dinamin?
++ odščipne vrat mešička
+- veže tovor na receptor
+- zlije mešiček z lizosomom
+- tvori košaro iz trikrakih enot
+! Košaro tvori klatrin. Mutanta K44A internalizacijo zavre.
+? Kakšen je evkromatin v TEM?
++ svetel, ker je razrahljan
+- temen, ker je zgoščen
+- kot zrnca z membrano
+- kot dvojna membrana
+! Temen je heterokromatin, ki je večinoma neaktiven.
+? Kakšno je pravilno zaporedje zorenja sekretnih zrn?
++ kondenzirajoča vakuola → nezrelo zrno → zrelo zrno
+- zrelo zrno → nezrelo zrno → kondenzirajoča vakuola
+- nezrelo zrno → kondenzirajoča vakuola → lizosom
+- fagosom → zrelo zrno → nezrelo zrno
+! Vsebina se med zorenjem zgoščuje.
+
+# Citoskelet in površina celice
+? Kolikšen je premer mikrotubula?
++ 25 nm
+- 7 nm
+- 10 nm
+- 100 nm
+! Aktinski filamenti merijo 7 nm, intermediarni okoli 10 nm.
+? Kako deluje taksol?
++ stabilizira mikrotubule
+- razgradi aktin
+- prepreči vezavo tubulina na + konec
+- veže intermediarne filamente
+! Kolhicin in nokodazol polimerizacijo zavirata.
+? S čim v celicah obarvamo aktinske filamente?
++ s faloidinom z rodaminom
+- s kolhicinom
+- s tripanskim modrilom
+- z Oil Red O
+! Faloidin se veže vzdolž filamenta in prepreči depolimerizacijo.
+? Kakšna je zgradba centriola?
++ 9 trojčkov mikrotubulov brez osrednjega para
+- 9 dvojčkov in osrednji par
+- 13 dvojčkov
+- 9 enojnih mikrotubulov
+! Zgradbo 9 × 2 + 2 ima migetalka.
+? Katera stičnica omogoča prehod majhnih molekul med celicama?
++ zevna
+- tesna
+- dezmosom
+- zonula adherens
+! Gradijo jo koneksini.
+? Kateri filamenti se vežejo na dezmosom?
++ intermediarni
+- aktinski
+- mikrotubuli
+- miozinski
+! Aktin se veže pri zonuli adherens.
+? Kaj podpira stereocilije?
++ aktinski filamenti
+- mikrotubuli 9 + 2
+- keratin
+- lamini
+! Kljub imenu niso migetalke in niso gibljivi.
+? Kaj izmerimo z metodo BRET?
++ bližino dveh proteinov
+- koncentracijo DNA
+- debelino membrane
+- pH v lizosomu
+! Prenos energije je mogoč le do razdalje okoli 10 nm.
+
+# Jedro in delitev celice
+? V kateri fazi se ločijo sestrske kromatide?
++ anafaza mitoze
+- profaza mitoze
+- anafaza mejoze I
+- metafaza mejoze I
+! Pri mejozi I se ločita homologna kromosoma.
+? V katerem delu profaze I poteka crossing-over?
++ pahiten
+- leptoten
+- zigoten
+- diakineza
+! V zigotenu poteka sinapsa, v diplotenu so vidne hiazme.
+? Kaj je Flemingovo telo?
++ ostanek vretena med hčerinskima celicama
+- Barrovo telesce v jedru
+- vključek v lizosomu
+- začetek akrosoma
+! Vidno je ob koncu citokineze.
+? Kakšno je pravilno zaporedje spermiogeneze?
++ Golgijeva faza → kapa → akrosomalna → zoritvena
+- kapa → Golgijeva faza → zoritvena → akrosomalna
+- akrosomalna → kapa → Golgijeva faza → zoritvena
+- zoritvena → akrosomalna → kapa → Golgijeva faza
+! Akrosom nastane iz Golgijevega aparata.
+? Koliko funkcionalnih gamet nastane iz enega primarnega oocita?
+= 1 | 0 |
+! Nastanejo še polarna telesca. Iz spermatocita I nastanejo 4 spermiji.

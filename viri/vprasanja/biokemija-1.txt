@@ -1,0 +1,415 @@
+# Voda, vezi in raztopine
+? Katera vez ali interakcija je najmočnejša?
++ kovalentna vez O–H
+- vodikova vez med molekulama vode
+- disperzijska interakcija
+- orientacijska interakcija med dipoloma
+! Kovalentna vez O–H ima okoli 460 kJ/mol, vodikova vez pa le okoli 20 kJ/mol.
+? Koliko vodikovih vezi tvori ena molekula vode v ledu?
++ 4
+- 2
+- 3
+- 6
+! Kot donor dve in kot akceptor dve. V tekoči vodi jih je v povprečju malo več kot tri.
+? Kateri element ima največjo elektronegativnost?
++ kisik
+- dušik
+- ogljik
+- vodik
+! O 3,5 > N 3,0 > C 2,5 > H 2,1.
+? Kaj poganja združevanje nepolarnih molekul v vodi?
++ povečanje entropije vode
+- tvorba kovalentnih vezi med njimi
+- elektrostatski privlak med njihovimi naboji
+- oddajanje protonov v vodo
+! Ob združitvi se sprostijo urejene molekule vode okoli nepolarnih površin. To je hidrofobni učinek.
+? Od česa so odvisne koligativne lastnosti raztopin?
++ od števila delcev topljenca
+- od kemijske vrste topljenca
+- od barve in naboja topljenca
+- samo od molske mase topila
+! Zato 1 mol NaCl (2 delca) učinkuje približno dvakrat močneje od 1 mol glukoze.
+? Kaj se zgodi z eritrocitom v hipotonični raztopini?
++ nabrekne in lahko poči
+- skrči se
+- nič, volumen ostane enak
+- izgubi hemoglobin zaradi aktivnega transporta
+! Voda vstopa v celico, ker je zunaj manj osmotsko aktivnih delcev. Posledica je hemoliza.
+? Katere trditve o vodi so pravilne?
++ Ima veliko specifično toploto.
++ Ima veliko izparilno toploto.
+- Je nepolarno topilo.
++ Je amfoterna, lahko je kislina ali baza.
+! Voda je polarna. Velika toplotna kapaciteta in izparilna toplota pomagata uravnavati telesno temperaturo.
+? Kaj opisuje Raoultov zakon?
++ znižanje parnega tlaka topila ob dodatku topljenca
+- odvisnost hitrosti reakcije od temperature
+- razmerje med tlakom in prostornino plina
+- odvisnost pH od razmerja baze in kisline
+! P₁ = X₁ · P₁⁰, kjer je X₁ molski delež topila.
+? Kaj je reverzna osmoza?
++ prehod topila skozi membrano proti čisti strani zaradi zunanjega tlaka
+- prehod topljenca po koncentracijskem gradientu
+- aktivni prenos vode ob porabi ATP
+- raztapljanje membrane v hipertonični raztopini
+! Zunanji tlak mora biti večji od osmoznega. Postopek se uporablja za pripravo čiste vode.
+
+# pH, kisline in baze
+? Izračunajte pH 0,05 M HCl.
+= 1.3 | 0.05 |
+! HCl je močna kislina: pH = −log 0,05 = 1,30.
+? Izračunajte pH 0,005 M raztopine Mg(OH)₂ (popolna disociacija).
+= 12 | 0.05 |
+! [OH⁻] = 2 · 0,005 = 0,01 M, pOH = 2, pH = 12.
+? Kolikokrat večja je [H⁺] pri pH 5 kot pri pH 7?
++ 100-krat
+- 2-krat
+- 20-krat
+- 1000-krat
+! Lestvica je logaritemska: 10⁻⁵ / 10⁻⁷ = 100.
+? Kaj je kislina po Brønstedu in Lowryju?
++ donor protona
+- akceptor protona
+- donor hidroksidnega iona
+- akceptor elektronskega para
+! Baza je akceptor protona. Definicija z elektronskim parom je Lewisova.
+? Katera kislina je najmočnejša?
++ tista s pKₐ 2,1
+- tista s pKₐ 4,7
+- tista s pKₐ 6,1
+- tista s pKₐ 9,3
+! Manjši pKₐ pomeni večjo Kₐ in s tem močnejšo disociacijo.
+? Kakšna je raztopina NH₄NO₃?
++ kisla
+- bazična
+- nevtralna
+- odvisno samo od temperature
+! NH₄⁺ je konjugirana kislina šibke baze, zato oddaja H⁺. 0,1 M raztopina ima pH okoli 5,1.
+? V 1 mL 0,03 M ocetne kisline je disociiranih 4,3 · 10¹⁷ molekul. Kolikšna je stopnja disociacije v odstotkih?
+= 2.4 | 0.1 | %
+! Vseh molekul je 0,03 · 0,001 · 6,02 · 10²³ = 1,8 · 10¹⁹. Delež je 2,4 %.
+? Kdaj pri titraciji šibke kisline velja pH = pKₐ?
++ ko je nevtralizirane polovica kisline
+- v ekvivalentni točki
+- pred dodatkom baze
+- ko je baze dvakrat preveč
+! Takrat je [HA] = [A⁻], zato je log 1 = 0. V ekvivalentni točki je pH višji.
+? Zakaj je fenolftalein primeren za titracijo ocetne kisline z NaOH?
++ Ekvivalentna točka je v bazičnem območju.
+- Ekvivalentna točka je pri pH 7.
+- Obarva se samo v močno kislem.
+- Reagira z acetatom.
+! Nastali acetat je šibka baza, zato je pH v ekvivalentni točki nad 7.
+
+# Pufri in acidobazno ravnotežje
+? Kaj sestavlja pufer?
++ šibka kislina in njena konjugirana baza
+- močna kislina in močna baza
+- močna kislina in njena sol
+- dve močni bazi
+! Šibka kislina veže dodani OH⁻, konjugirana baza pa dodani H⁺.
+? V katerem območju pH dobro deluje acetatni pufer s pKₐ 4,76?
++ 3,76–5,76
+- 1,76–7,76
+- 4,70–4,80
+- 5,76–7,76
+! Uporabno območje je pKₐ ± 1.
+? Acetatni pufer (pKₐ 4,745) vsebuje 0,0003 mol A⁻ in 0,0006 mol HA. Kolikšen je pH?
+= 4.44 | 0.03 |
+! pH = 4,745 + log(0,0003/0,0006) = 4,745 − 0,301 = 4,44.
+? Pufru iz prejšnjega primera (0,0003 mol A⁻, 0,0006 mol HA, pKₐ 4,745) dodamo 0,0002 mol HCl. Kolikšen je novi pH?
+= 3.84 | 0.03 |
+! A⁻ pade na 0,0001 mol, HA zraste na 0,0008 mol: 4,745 + log 0,125 = 3,84.
+? Kateri pufer je najpomembnejši v krvni plazmi?
++ bikarbonatni
+- acetatni
+- amonijev
+- citratni
+! Sistem je odprt: CO₂ uravnavajo pljuča, HCO₃⁻ pa ledvice.
+? Kolikšno je razmerje [HCO₃⁻] : [H₂CO₃] pri pH 7,4?
++ 20 : 1
+- 1 : 1
+- 1 : 20
+- 7 : 4
+! 7,4 = 6,1 + log x, torej je x okoli 20.
+? Kolikšen je normalni pH arterijske krvi?
++ 7,35–7,45
+- 6,8–7,2
+- 7,0–7,1
+- 7,6–7,8
+! Pod 7,35 govorimo o acidemiji, nad 7,45 o alkalemiji.
+? Kaj povzroči dolgotrajno bruhanje želodčne vsebine?
++ metabolno alkalozo
+- metabolno acidozo
+- respiratorno acidozo
+- respiratorno alkalozo
+! Izgubljamo HCl, zato relativno naraste HCO₃⁻.
+? Žival ima hudo drisko. Katera motnja je najverjetnejša?
++ metabolna acidoza
+- metabolna alkaloza
+- respiratorna alkaloza
+- respiratorna acidoza
+! Z blatom izgublja bikarbonat.
+? Kaj je prvotna sprememba pri respiratorni acidozi?
++ zvišan pCO₂
+- znižan pCO₂
+- znižan HCO₃⁻
+- zvišan pO₂
+! Vzrok je hipoventilacija. Ledvice nato kompenzacijsko zadržijo HCO₃⁻.
+? Kako telo hitro kompenzira metabolno acidozo?
++ s hiperventilacijo
+- s hipoventilacijo
+- z izločanjem bikarbonata
+- s tvorbo HCl v želodcu
+! Pospešeno dihanje zniža pCO₂ in s tem [H⁺].
+? Kateri ioni prevladujejo znotraj celice?
++ K⁺
++ HPO₄²⁻
+- Na⁺
+- Cl⁻
++ Mg²⁺
+! Na⁺, Cl⁻ in HCO₃⁻ prevladujejo zunaj celice.
+
+# Termodinamika
+? Kdaj je reakcija pri stalnem P in T spontana?
++ ko je ΔG < 0
+- ko je ΔG > 0
+- ko je ΔG = 0
+- ko je ΔH > 0
+! ΔG = 0 pomeni ravnotežje, ΔG > 0 pa endergono reakcijo.
+? Reakcija ima ΔH < 0 in ΔS > 0. Kdaj je spontana?
++ pri vseh temperaturah
+- samo pri nizkih temperaturah
+- samo pri visokih temperaturah
+- nikoli
+! Oba člena v ΔG = ΔH − TΔS prispevata k negativnemu ΔG.
+? Kaj pove Hessov zakon?
++ Sprememba entalpije ni odvisna od poti.
+- Entropija vesolja se zmanjšuje.
+- Tlak plina je sorazmeren s prostornino.
+- Hitrost reakcije je odvisna od poti.
+! Entalpija je funkcija stanja.
+? Izračunajte ΔG°′ (kJ/mol) pri 25 °C za reakcijo s K = 100.
+= -11.4 | 0.3 | kJ/mol
+! ΔG°′ = −RT ln K = −8,314 · 298 · 4,605 = −11,4 kJ/mol.
+? Fosforilacija glukoze ima ΔG°′ +14 kJ/mol, hidroliza ATP −30,5 kJ/mol. Kolikšen je ΔG°′ sklopljene reakcije?
+= -16.5 | 0.6 | kJ/mol
+! Vrednosti se seštejeta: +14 − 30,5 = −16,5 kJ/mol.
+? Taljenje ledu: ΔH = 6009 J/mol, ΔS = 22 J/mol K. Kolikšen je ΔG pri 25 °C (298 K)?
+= -547 | 15 | J/mol
+! 6009 − 298 · 22 = −547 J/mol, zato se led pri 25 °C spontano tali.
+? Kaj velja za negativen ΔG?
++ pove, da je reakcija mogoča, ne pa, kako hitra je
+- pove, da je reakcija zelo hitra
+- pomeni, da encim ni potreben
+- pomeni, da je reakcija v ravnotežju
+! Hitrost določa aktivacijska energija.
+? Pri katerem načinu krava oddaja toploto s potenjem in dihanjem?
++ evaporacija
+- kondukcija
+- konvekcija
+- radiacija
+! Izhlapevanje porabi veliko toplote. Ko je okolje toplejše od telesa, je to edini učinkoviti način.
+
+# Ogljikovi hidrati
+? V čem se razlikujeta glukoza in galaktoza?
++ v razporeditvi na C4
+- v razporeditvi na C2
+- v številu ogljikov
+- glukoza je aldoza, galaktoza ketoza
+! Glukoza in galaktoza sta epimera na C4, glukoza in manoza na C2.
+? Kateri disaharid ni reducirajoč?
++ saharoza
+- laktoza
+- maltoza
+- celobioza
+! Obe anomerni skupini sta vezani v glikozidno vez.
+? Katera vez povezuje enote v laktozi?
++ β(1→4)
+- α(1→4)
+- α(1→6)
+- α1→β2
+! Laktoza je galaktoza β(1→4) glukoza; razgradi jo laktaza.
+? Zakaj sesalci s svojimi encimi ne prebavijo celuloze?
++ Nimajo encima za vezi β(1→4) med glukozami.
+- Celuloza je iz fruktoze.
+- Celuloza ne vsebuje glikozidnih vezi.
+- Celuloza je beljakovina.
+! Prežvekovalci to zmorejo s pomočjo mikroorganizmov v vampu.
+? Kaj loči glikogen od amilopektina?
++ Glikogen je bolj razvejan.
+- Glikogen vsebuje vezi β.
+- Glikogen je iz galaktoze.
+- Glikogen je nerazvejan.
+! Glikogen ima razvejišča na 8–12 enot, amilopektin na 24–30.
+? Kaj gradi hitin?
++ N-acetilglukozamin
+- glukoza
+- galaktoza
+- glukuronska kislina
+! Enote so povezane z vezmi β(1→4), podobno kot v celulozi.
+? Kateri terminalni sladkor določa krvno skupino B?
++ galaktoza
+- N-acetilgalaktozamin
+- fukoza
+- sialinska kislina
+! Skupina A ima N-acetilgalaktozamin, skupina 0 pa ne nosi nobenega od obeh.
+? Na katero aminokislino se vežejo N-vezani oligosaharidi?
++ asparagin
+- serin
+- treonin
+- lizin
+! O-vezani se vežejo na serin ali treonin.
+? Kaj cepi lizocim?
++ vez med NAM in NAG v peptidoglikanu
+- peptidne vezi v kapsidi
+- vezi α(1→4) v škrobu
+- estrske vezi v fosfolipidih
+! Zato je naravna obramba pred bakterijami, predvsem po Gramu pozitivnimi.
+? Kaj je mutarotacija?
++ prehajanje med anomeroma α in β v raztopini
+- pretvorba aldoze v ketozo
+- pretvorba D-oblike v L-obliko
+- mutacija gena za glikozidazo
+! Poteka prek odprte verige in spremeni optično sučnost.
+
+# Lipidi
+? Katera maščobna kislina ima najnižje tališče?
++ linolenska (18:3)
+- stearinska (18:0)
+- oleinska (18:1)
+- linolna (18:2)
+! Vsaka dvojna vez cis prepogne verigo in oslabi zlaganje.
+? Kaj nastane pri umiljenju triacilglicerola?
++ glicerol in soli maščobnih kislin
+- glicerol in proste aminokisline
+- holesterol in fosfat
+- sfingozin in glukoza
+! Soli maščobnih kislin so mila.
+? Kateri lipid nima glicerola?
++ sfingomielin
+- lecitin
+- kardiolipin
+- triacilglicerol
+! Sfingolipidi temeljijo na sfingozinu.
+? Kateri encim zavre aspirin?
++ ciklooksigenazo
+- lipoksigenazo
+- fosfolipazo C
+- acetilholinesterazo
+! Zato upade sinteza prostaglandinov in tromboksanov, levkotrieni pa nastajajo po poti lipoksigenaze.
+? Pomanjkanje katerega vitamina povzroči motnje strjevanja krvi?
++ K
+- A
+- D
+- E
+! Vitamin K je potreben za karboksilacijo glutamata v faktorjih strjevanja.
+? Iz katere maščobne kisline nastajajo eikozanoidi?
++ arahidonske
+- palmitinske
+- stearinske
+- oleinske
+! Arahidonska kislina ima 20 C in 4 dvojne vezi (Δ5,8,11,14).
+
+# Aminokisline in proteini
+? Katera aminokislina najbolje pufra blizu fiziološkega pH?
++ histidin
+- lizin
+- aspartat
+- arginin
+! Imidazolna skupina ima pK okoli 6,0.
+? Katera aminokislina ni kiralna?
++ glicin
+- alanin
+- prolin
+- serin
+! Stranska skupina glicina je vodik, zato α-ogljik nima štirih različnih skupin.
+? Kakšen je naboj proteina pri pH, ki je višji od njegove pI?
++ negativen
+- pozitiven
+- enak nič
+- odvisen samo od molske mase
+! Nad pI skupine oddajajo protone.
+? Kje cepi tripsin?
++ za lizinom in argininom
+- za fenilalaninom in tirozinom
+- za metioninom
+- za prolinom
+! Za aromatskimi cepi kimotripsin, za metioninom pa CNBr.
+? Katera aminokislina prekinja α-heliks?
++ prolin
+- alanin
+- levcin
+- glutamat
+! Obroč onemogoča ustrezni kot in nima N–H za vodikovo vez.
+? Katera zgradba se pri denaturaciji praviloma ohrani?
++ primarna
+- sekundarna
+- terciarna
+- kvartarna
+! Peptidne vezi ostanejo cele.
+? Kaj loči SDS-PAGE?
++ proteine po molski masi
+- proteine po naravnem naboju
+- DNA po zaporedju baz
+- lipide po topnosti
+! SDS prekrije proteine z enakomernim negativnim nabojem.
+? Kaj se zgodi pri prionskih boleznih?
++ PrPᶜ preide v obliko z več β-strukture.
+- PrPᶜ se razgradi v aminokisline.
+- Virus vstavi gen v DNA gostitelja.
+- Protein izgubi vse peptidne vezi.
+! Napačno zvita oblika PrPSc sproža pretvorbo normalne.
+? Katera mutacija povzroči srpasto anemijo?
++ Glu6Val v verigi β
+- Val6Glu v verigi α
+- Lys6Pro v verigi β
+- Glu6Lys v verigi α
+! Hidrofobni valin omogoči združevanje deoksihemoglobina v vlakna.
+? Koliko aminokislinskih ostankov je na zavoj α-heliksa?
+= 3.6 | 0.05 |
+! Višina zavoja je 0,54 nm.
+? Katero ponovitev ima kolagen?
++ Gly-X-Y
+- Pro-Glu-X
+- Cys-X-X-Cys
+- Leu-X-Y
+! Le glicin je dovolj majhen za sredino trojne vijačnice.
+? Pri pomanjkanju katerega vitamina je motena hidroksilacija prolina v kolagenu?
++ C
+- D
+- K
+- B12
+! Vitamin C ohranja železo v prolil-hidroksilazi v obliki Fe²⁺. Pomanjkanje povzroči skorbut.
+? Kateri lipoprotein prenaša holesterol iz tkiv nazaj v jetra?
++ HDL
+- LDL
+- VLDL
+- hilomikroni
+! HDL ima največ proteina (okoli 55 %) in največjo gostoto.
+? Kateri del protitelesa veže antigen?
++ Fab
+- Fc
+- zgibna regija
+- disulfidni mostički
+! Papain razcepi IgG na dva dela Fab in en Fc.
+
+# Membrane in transport
+? Koliko ionov prenese Na⁺/K⁺-ATPaza na en ATP?
++ 3 Na⁺ ven in 2 K⁺ noter
+- 2 Na⁺ ven in 3 K⁺ noter
+- 3 Na⁺ noter in 2 K⁺ ven
+- 1 Na⁺ ven in 1 K⁺ noter
+! Zato je črpalka elektrogena.
+? Kaj velja za olajšano difuzijo?
++ Poteka po gradientu.
++ Potrebuje prenašalec ali kanal.
+- Porablja ATP.
++ Pri prenašalcih je nasitljiva.
+! Primer je vstop glukoze prek GLUT.
+? Kako imenujemo sočasni prenos dveh snovi v nasprotnih smereh?
++ antiport
+- simport
+- uniport
+- difuzija
+! Pri simportu gresta obe snovi v isto smer.
